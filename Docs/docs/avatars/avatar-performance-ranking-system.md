@@ -293,7 +293,7 @@ On VRChat for mobile devices, the Avatar Performance Rank Block is set to "Mediu
 
 You cannot disable the Avatar Performance Rank Block system on mobile. In other words, avatars that are ranked as "Very Poor" will always have their display managed VRChat for mobile, and may not display at all.
 
-No matter what setting you choose, if the [Avatar Component](/avatars/avatar-components) limits are exceeded on mobile devices, all of those components will be removed. In short, there is a hard cap for Avatar Components on mobile avatars.
+No matter what setting you choose, if the [Avatar Component](/avatars/avatar-components) limits are exceeded on mobile devices, all of those components will be removed. In short, there is a hard cap for Avatar Components on mobile avatars. 
 
 ### Overriding Individual Avatars
 :::danger
